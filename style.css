@@ -1,0 +1,12 @@
+/* One small stylesheet for the two public pages. The app's own theme lives in theme/. */
+:root { color-scheme: light dark; }
+body {
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+h1 { font-size: 1.75rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; }
+li { margin: 0.35rem 0; }
+.updated { opacity: 0.7; }
